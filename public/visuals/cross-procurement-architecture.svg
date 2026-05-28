@@ -1,0 +1,81 @@
+<svg width="1200" height="680" viewBox="0 0 1200 680" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1200" height="680" rx="40" fill="#0D2E4A"/>
+  <rect x="40" y="40" width="1120" height="600" rx="28" fill="#112F4A" stroke="rgba(255,255,255,0.08)" stroke-width="1.5"/>
+
+  <!-- Title -->
+  <text x="80" y="100" fill="#F3D99D" font-family="Arial, sans-serif" font-size="28" font-weight="700">Cross Procurement — Unified Platform Architecture</text>
+  <text x="80" y="132" fill="#8FB7D2" font-family="Arial, sans-serif" font-size="16">AI-First · Platform Integration · Enterprise Stack</text>
+
+  <!-- Left: CrossBuy box -->
+  <rect x="80" y="200" width="220" height="140" rx="20" fill="#1A3F5E" stroke="#8FB7D2" stroke-width="1.5"/>
+  <text x="140" y="260" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="20" font-weight="700">CrossBuy</text>
+  <text x="118" y="290" fill="#8FB7D2" font-family="Arial, sans-serif" font-size="13">Product Purchasing</text>
+  <text x="140" y="318" fill="#8FB7D2" font-family="Arial, sans-serif" font-size="13">System</text>
+
+  <!-- Left: CrossPO box -->
+  <rect x="80" y="380" width="220" height="140" rx="20" fill="#1A3F5E" stroke="#8FB7D2" stroke-width="1.5"/>
+  <text x="148" y="440" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="20" font-weight="700">CrossPO</text>
+  <text x="118" y="470" fill="#8FB7D2" font-family="Arial, sans-serif" font-size="13">Purchase Order</text>
+  <text x="128" y="498" fill="#8FB7D2" font-family="Arial, sans-serif" font-size="13">Management</text>
+
+  <!-- Merge arrows from CrossBuy and CrossPO to center -->
+  <path d="M300 270C380 270 380 360 460 360" stroke="#C89B3C" stroke-width="3" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" from="40" to="0" dur="2s" repeatCount="indefinite"/>
+  </path>
+  <path d="M300 450C380 450 380 360 460 360" stroke="#C89B3C" stroke-width="3" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" from="40" to="0" dur="2s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Arrow indicator -->
+  <polygon points="455,352 455,368 468,360" fill="#C89B3C"/>
+
+  <!-- Center: Unified Platform -->
+  <rect x="480" y="240" width="280" height="240" rx="28" fill="#1E4A2E" stroke="#28A083" stroke-width="2"/>
+  <rect x="500" y="260" width="240" height="50" rx="12" fill="#28A083" opacity="0.2"/>
+  <text x="530" y="292" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="18" font-weight="700">Cross Procurement</text>
+  <text x="520" y="336" fill="#A8D8C8" font-family="Arial, sans-serif" font-size="14">Unified Platform</text>
+
+  <!-- AI Core inside -->
+  <rect x="540" y="360" width="160" height="80" rx="16" fill="rgba(243,217,157,0.12)" stroke="#F3D99D" stroke-width="1.5"/>
+  <circle cx="590" cy="400" r="18" fill="#F3D99D" opacity="0.2"/>
+  <text x="576" y="406" fill="#F3D99D" font-family="Arial, sans-serif" font-size="14" font-weight="700">AI</text>
+  <text x="620" y="395" fill="#F3D99D" font-family="Arial, sans-serif" font-size="12" font-weight="700">AI-First</text>
+  <text x="620" y="415" fill="#D9C88A" font-family="Arial, sans-serif" font-size="11">Architecture</text>
+
+  <!-- Pulse on AI -->
+  <circle cx="590" cy="400" r="22" fill="none" stroke="#F3D99D" stroke-width="1" opacity="0.5">
+    <animate attributeName="r" from="22" to="34" dur="2.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" from="0.5" to="0" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Right side: outputs -->
+  <!-- Security -->
+  <path d="M760 310C820 310 820 230 880 230" stroke="#D16B4D" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 6">
+    <animate attributeName="stroke-dashoffset" from="12" to="0" dur="1.5s" repeatCount="indefinite"/>
+  </path>
+  <rect x="880" y="190" width="240" height="80" rx="18" fill="#1A3F5E" stroke="#D16B4D" stroke-width="1.5"/>
+  <text x="920" y="228" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="16" font-weight="700">Data Privacy</text>
+  <text x="920" y="253" fill="#D19B8D" font-family="Arial, sans-serif" font-size="13">Enterprise Stack · Compliance</text>
+
+  <!-- Scalability -->
+  <path d="M760 360C820 360 820 360 880 360" stroke="#28A083" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 6">
+    <animate attributeName="stroke-dashoffset" from="12" to="0" dur="1.8s" repeatCount="indefinite"/>
+  </path>
+  <rect x="880" y="320" width="240" height="80" rx="18" fill="#1A3F5E" stroke="#28A083" stroke-width="1.5"/>
+  <text x="920" y="358" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="16" font-weight="700">Scalability</text>
+  <text x="920" y="383" fill="#A8D8C8" font-family="Arial, sans-serif" font-size="13">Microservices · Event-Driven</text>
+
+  <!-- AI Productivity -->
+  <path d="M760 410C820 410 820 490 880 490" stroke="#F3D99D" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 6">
+    <animate attributeName="stroke-dashoffset" from="12" to="0" dur="2s" repeatCount="indefinite"/>
+  </path>
+  <rect x="880" y="450" width="240" height="80" rx="18" fill="#1A3F5E" stroke="#F3D99D" stroke-width="1.5"/>
+  <text x="920" y="488" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="16" font-weight="700">AI Productivity</text>
+  <text x="920" y="513" fill="#D9C88A" font-family="Arial, sans-serif" font-size="13">Automation · Intelligence</text>
+
+  <!-- Bottom bar -->
+  <rect x="80" y="570" width="1040" height="50" rx="14" fill="rgba(40,160,131,0.15)" stroke="#28A083" stroke-width="1"/>
+  <text x="120" y="601" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="16" font-weight="700">Goal:</text>
+  <text x="172" y="601" fill="#A8D8C8" font-family="Arial, sans-serif" font-size="16">แพลตฟอร์มที่อัจฉริยะ ปลอดภัย และพร้อม Scale สำหรับ Enterprise</text>
+</svg>

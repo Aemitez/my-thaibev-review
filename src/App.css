@@ -25,6 +25,21 @@
 	text-transform: uppercase;
 }
 
+/* Scroll-triggered reveal */
+.scroll-reveal {
+	opacity: 0;
+	transform: translateY(32px);
+	transition:
+		opacity 700ms cubic-bezier(0.22, 1, 0.36, 1),
+		transform 700ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.scroll-reveal.in-view {
+	opacity: 1;
+	transform: translateY(0);
+}
+
+/* Hero initial animations (not scroll-dependent) */
 .reveal-up {
 	animation: reveal-up 760ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }
@@ -43,6 +58,15 @@
 
 .executive-card.delay-2 {
 	animation-delay: 180ms;
+}
+
+/* Floating badge animations */
+.badge-float {
+	animation: badge-float 4s ease-in-out infinite alternate;
+}
+
+.badge-float-alt {
+	animation: badge-float-alt 5s ease-in-out infinite alternate;
 }
 
 .project-panel {
@@ -126,6 +150,26 @@
 
 	to {
 		transform: translate3d(34px, 22px, 0);
+	}
+}
+
+@keyframes badge-float {
+	from {
+		transform: translateY(0px);
+	}
+
+	to {
+		transform: translateY(-10px);
+	}
+}
+
+@keyframes badge-float-alt {
+	from {
+		transform: translateY(0px);
+	}
+
+	to {
+		transform: translateY(-8px) translateX(4px);
 	}
 }
 
