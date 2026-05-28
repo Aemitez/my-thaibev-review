@@ -1,0 +1,26 @@
+<svg width="1200" height="760" viewBox="0 0 1200 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="760" rx="44" fill="#F6F8FA"/>
+  <rect x="54" y="54" width="1092" height="652" rx="34" fill="#FFFFFF" stroke="#D7E3EA" stroke-width="2"/>
+  <text x="92" y="122" fill="#073B73" font-family="Arial, sans-serif" font-size="34" font-weight="700">AI-Driven Chatbot</text>
+  <text x="92" y="160" fill="#60758A" font-family="Arial, sans-serif" font-size="20">LLM · Business Context · Hallucination Control · Autonomous Assistant</text>
+  <rect x="104" y="252" width="260" height="124" rx="28" fill="#E7F1F8" stroke="#8FB7D2" stroke-width="2"/>
+  <text x="154" y="306" fill="#073B73" font-family="Arial, sans-serif" font-size="23" font-weight="700">Customer</text>
+  <text x="154" y="340" fill="#60758A" font-family="Arial, sans-serif" font-size="17">Business question</text>
+  <rect x="470" y="214" width="260" height="200" rx="34" fill="#FDF7E7" stroke="#C89B3C" stroke-width="2"/>
+  <circle cx="600" cy="290" r="44" fill="#C89B3C" opacity="0.22"/>
+  <text x="562" y="298" fill="#6E4C11" font-family="Arial, sans-serif" font-size="28" font-weight="700">LLM</text>
+  <text x="528" y="354" fill="#60758A" font-family="Arial, sans-serif" font-size="18">Reasoning layer</text>
+  <rect x="842" y="252" width="260" height="124" rx="28" fill="#E9F8F3" stroke="#28A083" stroke-width="2"/>
+  <text x="898" y="306" fill="#0F6B58" font-family="Arial, sans-serif" font-size="23" font-weight="700">Answer</text>
+  <text x="898" y="340" fill="#60758A" font-family="Arial, sans-serif" font-size="17">Grounded response</text>
+  <rect x="226" y="486" width="254" height="92" rx="22" fill="#EEF4FF" stroke="#7395D1" stroke-width="2"/>
+  <text x="270" y="540" fill="#345386" font-family="Arial, sans-serif" font-size="21" font-weight="700">Business Context</text>
+  <rect x="720" y="486" width="254" height="92" rx="22" fill="#FCEFEA" stroke="#D16B4D" stroke-width="2"/>
+  <text x="764" y="540" fill="#8A2E1A" font-family="Arial, sans-serif" font-size="21" font-weight="700">Validation Guard</text>
+  <path d="M364 314H470" stroke="#7890A3" stroke-width="5" stroke-linecap="round"/>
+  <path d="M730 314H842" stroke="#7890A3" stroke-width="5" stroke-linecap="round"/>
+  <path d="M480 532C522 532 532 414 574 414" stroke="#7395D1" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 12"/>
+  <path d="M720 532C678 532 668 414 626 414" stroke="#D16B4D" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 12"/>
+  <rect x="92" y="610" width="1008" height="58" rx="18" fill="#082F57"/>
+  <text x="132" y="647" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="22" font-weight="700">Outcome: MVP ready to scale toward autonomous enterprise assistance</text>
+</svg>

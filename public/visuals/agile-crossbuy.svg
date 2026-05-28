@@ -1,0 +1,32 @@
+<svg width="1200" height="760" viewBox="0 0 1200 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="760" rx="44" fill="#F6F8FA"/>
+  <rect x="54" y="54" width="1092" height="652" rx="34" fill="#FFFFFF" stroke="#D7E3EA" stroke-width="2"/>
+  <text x="92" y="122" fill="#073B73" font-family="Arial, sans-serif" font-size="34" font-weight="700">CrossBuy Delivery Model</text>
+  <text x="92" y="160" fill="#60758A" font-family="Arial, sans-serif" font-size="20">High-Performance Agile · Sprint Discipline · Team Learning Curve</text>
+  <circle cx="600" cy="390" r="184" fill="#FDF7E7" stroke="#C89B3C" stroke-width="3"/>
+  <circle cx="600" cy="390" r="112" fill="#FFFFFF" stroke="#D7E3EA" stroke-width="2"/>
+  <text x="532" y="378" fill="#073B73" font-family="Arial, sans-serif" font-size="24" font-weight="700">Sprint</text>
+  <text x="514" y="413" fill="#60758A" font-family="Arial, sans-serif" font-size="18">Commitment</text>
+  <path d="M600 206C701 206 784 289 784 390" stroke="#28A083" stroke-width="16" stroke-linecap="round"/>
+  <path d="M784 390C784 491 701 574 600 574" stroke="#073B73" stroke-width="16" stroke-linecap="round"/>
+  <path d="M600 574C499 574 416 491 416 390" stroke="#C89B3C" stroke-width="16" stroke-linecap="round"/>
+  <path d="M416 390C416 289 499 206 600 206" stroke="#8FB7D2" stroke-width="16" stroke-linecap="round"/>
+  <rect x="104" y="260" width="220" height="98" rx="22" fill="#E7F1F8" stroke="#8FB7D2" stroke-width="2"/>
+  <text x="148" y="313" fill="#073B73" font-family="Arial, sans-serif" font-size="22" font-weight="700">Backlog</text>
+  <text x="148" y="342" fill="#60758A" font-family="Arial, sans-serif" font-size="16">Prioritized value</text>
+  <rect x="876" y="260" width="220" height="98" rx="22" fill="#E9F8F3" stroke="#28A083" stroke-width="2"/>
+  <text x="922" y="313" fill="#0F6B58" font-family="Arial, sans-serif" font-size="22" font-weight="700">Delivery</text>
+  <text x="922" y="342" fill="#60758A" font-family="Arial, sans-serif" font-size="16">Sprint output</text>
+  <rect x="104" y="450" width="220" height="98" rx="22" fill="#FCEFEA" stroke="#D16B4D" stroke-width="2"/>
+  <text x="148" y="503" fill="#8A2E1A" font-family="Arial, sans-serif" font-size="22" font-weight="700">Learning</text>
+  <text x="148" y="532" fill="#60758A" font-family="Arial, sans-serif" font-size="16">New technology</text>
+  <rect x="876" y="450" width="220" height="98" rx="22" fill="#EEF4FF" stroke="#7395D1" stroke-width="2"/>
+  <text x="922" y="503" fill="#345386" font-family="Arial, sans-serif" font-size="22" font-weight="700">Review</text>
+  <text x="922" y="532" fill="#60758A" font-family="Arial, sans-serif" font-size="16">Continuous improve</text>
+  <path d="M324 309H398" stroke="#7890A3" stroke-width="4" stroke-linecap="round"/>
+  <path d="M802 309H876" stroke="#7890A3" stroke-width="4" stroke-linecap="round"/>
+  <path d="M324 499H398" stroke="#7890A3" stroke-width="4" stroke-linecap="round"/>
+  <path d="M802 499H876" stroke="#7890A3" stroke-width="4" stroke-linecap="round"/>
+  <rect x="92" y="610" width="1008" height="58" rx="18" fill="#082F57"/>
+  <text x="132" y="647" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="22" font-weight="700">Outcome: disciplined delivery across every sprint cycle</text>
+</svg>

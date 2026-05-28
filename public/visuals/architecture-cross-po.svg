@@ -1,0 +1,36 @@
+<svg width="1200" height="760" viewBox="0 0 1200 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="760" rx="44" fill="#F7FAFC"/>
+  <rect x="48" y="48" width="1104" height="664" rx="34" fill="#FFFFFF" stroke="#D7E3EA" stroke-width="2"/>
+  <text x="86" y="116" fill="#073B73" font-family="Arial, sans-serif" font-size="34" font-weight="700">Cross PO Architecture</text>
+  <text x="86" y="154" fill="#60758A" font-family="Arial, sans-serif" font-size="20">Microservices · Event-Driven · Real-time Synchronization</text>
+  <rect x="86" y="238" width="202" height="116" rx="22" fill="#E7F1F8" stroke="#8FB7D2" stroke-width="2"/>
+  <text x="124" y="289" fill="#073B73" font-family="Arial, sans-serif" font-size="23" font-weight="700">Web App</text>
+  <text x="124" y="322" fill="#60758A" font-family="Arial, sans-serif" font-size="17">User Interface</text>
+  <rect x="422" y="218" width="234" height="86" rx="22" fill="#FDF7E7" stroke="#C89B3C" stroke-width="2"/>
+  <text x="470" y="271" fill="#6E4C11" font-family="Arial, sans-serif" font-size="22" font-weight="700">API Gateway</text>
+  <rect x="744" y="198" width="160" height="78" rx="20" fill="#E9F8F3" stroke="#28A083" stroke-width="2"/>
+  <text x="781" y="247" fill="#0F6B58" font-family="Arial, sans-serif" font-size="20" font-weight="700">PO</text>
+  <rect x="936" y="198" width="160" height="78" rx="20" fill="#E9F8F3" stroke="#28A083" stroke-width="2"/>
+  <text x="976" y="247" fill="#0F6B58" font-family="Arial, sans-serif" font-size="20" font-weight="700">Vendor</text>
+  <rect x="744" y="318" width="160" height="78" rx="20" fill="#E9F8F3" stroke="#28A083" stroke-width="2"/>
+  <text x="774" y="367" fill="#0F6B58" font-family="Arial, sans-serif" font-size="20" font-weight="700">Workflow</text>
+  <rect x="936" y="318" width="160" height="78" rx="20" fill="#E9F8F3" stroke="#28A083" stroke-width="2"/>
+  <text x="978" y="367" fill="#0F6B58" font-family="Arial, sans-serif" font-size="20" font-weight="700">Notify</text>
+  <rect x="418" y="430" width="238" height="94" rx="22" fill="#FCEFEA" stroke="#D16B4D" stroke-width="2"/>
+  <text x="486" y="485" fill="#8A2E1A" font-family="Arial, sans-serif" font-size="22" font-weight="700">Kafka</text>
+  <text x="460" y="512" fill="#9B6A5C" font-family="Arial, sans-serif" font-size="16">Event Backbone</text>
+  <rect x="744" y="472" width="160" height="82" rx="20" fill="#EEF4FF" stroke="#7395D1" stroke-width="2"/>
+  <text x="786" y="523" fill="#345386" font-family="Arial, sans-serif" font-size="20" font-weight="700">Redis</text>
+  <rect x="936" y="472" width="160" height="82" rx="20" fill="#EEF4FF" stroke="#7395D1" stroke-width="2"/>
+  <text x="972" y="523" fill="#345386" font-family="Arial, sans-serif" font-size="20" font-weight="700">Firebase</text>
+  <path d="M288 296H422" stroke="#7890A3" stroke-width="4" stroke-linecap="round"/>
+  <path d="M656 262H724" stroke="#7890A3" stroke-width="4" stroke-linecap="round"/>
+  <path d="M656 262C704 262 704 357 744 357" stroke="#7890A3" stroke-width="4" stroke-linecap="round"/>
+  <path d="M904 237H936" stroke="#7890A3" stroke-width="4" stroke-linecap="round"/>
+  <path d="M904 357H936" stroke="#7890A3" stroke-width="4" stroke-linecap="round"/>
+  <path d="M537 304V430" stroke="#C89B3C" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 12"/>
+  <path d="M656 477H744" stroke="#7890A3" stroke-width="4" stroke-linecap="round"/>
+  <path d="M904 513H936" stroke="#7890A3" stroke-width="4" stroke-linecap="round"/>
+  <rect x="86" y="588" width="1010" height="62" rx="18" fill="#082F57"/>
+  <text x="124" y="628" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="22" font-weight="700">Outcome: scalable foundation for long-term enterprise growth</text>
+</svg>
